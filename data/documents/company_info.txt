@@ -1,0 +1,16 @@
+Company Knowledge Base
+
+Our company provides AI and software development solutions.
+
+The company offers services in:
+1. Artificial Intelligence
+2. Machine Learning
+3. Web Development
+4. Data Analytics
+5. Cloud Computing
+
+The company follows a flexible working model. Employees can collaborate through online meetings and project management tools.
+
+The customer support team is available from Monday to Friday, from 9:00 AM to 6:00 PM.
+
+New information can be added to this knowledge base at any time. The chatbot should automatically detect and process newly added documents so that its knowledge base remains up to date.
